@@ -1,0 +1,3 @@
+The export mechanism is an experimental approach, which allows for the retrieval of (by default) 10,000 records at a time. The approach is documented [here](http://wiki.servicenow.com/index.php?title=Exporting_Data). This should be significantly faster than the [request](https://github.com/nemski/rs_service_now/wiki/request) mechanism, as most of the time taken to export data is latency to/from ServiceNow, even when using private WAN links.
+
+This method has not been field tested, does not come with any guarantees, yada yada.
